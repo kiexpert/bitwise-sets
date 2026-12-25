@@ -98,6 +98,16 @@ This repository is the home of multiple experimental and production-grade sets b
 
 ---
 
+## Technical Note (v19)
+
+**Bitwise Sort Keys in Binary Trees: Structural Rank Encoding and Stable Dyadic Labels** — Will Gi-il Kim, revised technical note, 2026-12-25. Independent reproducibility review completed; not a peer-reviewed journal publication. The note establishes the structural mapping and its inverse, distinguishes stable dyadic labels from dynamic value ranks, and reports scoped static-layout measurements.
+
+- [PDF](docs/WkBitwiseSortSet-v19.pdf)
+- [Manuscript](docs/WkBitwiseSortSet-v19.md)
+- [Reproduction package, including the original license](docs/WkBitwiseSortSet-v19-reproduction.zip)
+
+The existing BitwiseSets License v1.0 and original rights notice remain unchanged; the historical v18 is retained below.
+
 ## Official Paper (v18)
 
 > Final version released internally at Kivilab.
